@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecossistema OFS — Central</title>
+  <meta name="description" content="Central do ecossistema OFS (Obsidian Fault Script): playground, catálogo de bibliotecas, exercícios Rosetta e relatórios de desempenho." />
+  <style>
+    :root { --bg:#0a0812; --surface:rgba(255,255,255,.035); --border:rgba(255,255,255,.09); --text:#eae6f7; --muted:#a49cc4; --electric:#8b5cf6; --cyan:#00f0ff; --pink:#ff006e; --ok:#34d399; --mono:"JetBrains Mono",ui-monospace,monospace; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,sans-serif; }
+    a { color:var(--cyan); }
+    .wrap { max-width:1080px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+    header h1 { font-size:2.2rem; margin:.2rem 0; }
+    .eyebrow { font-family:var(--mono); color:var(--cyan); font-size:.85rem; letter-spacing:.08em; }
+    .lead { color:var(--muted); max-width:70ch; }
+    nav.sumario { display:flex; flex-wrap:wrap; gap:.5rem; margin:1.25rem 0 2rem; }
+    nav.sumario a { border:1px solid var(--border); border-radius:999px; padding:.35rem .9rem; text-decoration:none; color:var(--muted); }
+    nav.sumario a:hover { border-color:var(--electric); color:var(--text); }
+    section { margin-top:2.5rem; }
+    section h2 { font-size:1.4rem; margin-bottom:.25rem; }
+    .sub { color:var(--muted); margin:0 0 1rem; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:1rem; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:1.1rem 1.2rem; }
+    .card h3 { margin:0 0 .35rem; font-size:1.05rem; }
+    .card p { margin:0 0 .6rem; color:var(--muted); font-size:.93rem; }
+    .btn { display:inline-block; font:inherit; font-size:.9rem; color:var(--text); background:transparent; border:1px solid var(--border); border-radius:10px; padding:.45rem .9rem; cursor:pointer; text-decoration:none; }
+    .btn:hover { border-color:var(--electric); }
+    .btn:disabled { opacity:.45; cursor:not-allowed; }
+    .btn-primary { background:linear-gradient(120deg,var(--electric),var(--cyan)); border:0; color:#0a0812; font-weight:600; }
+    .mono { font-family:var(--mono); }
+    .muted { color:var(--muted); }
+    .ex { background:var(--surface); border:1px solid var(--border); border-radius:14px; margin-bottom:.75rem; overflow:hidden; }
+    .ex summary { cursor:pointer; padding:.8rem 1rem; display:flex; gap:.75rem; align-items:center; justify-content:space-between; flex-wrap:wrap; list-style:none; }
+    .ex summary::-webkit-details-marker { display:none; }
+    .ex-body { padding:0 1rem 1rem; }
+    pre { background:#07060d; border:1px solid var(--border); border-radius:10px; padding:.75rem; overflow:auto; font:.85rem/1.5 var(--mono); margin:.5rem 0; white-space:pre-wrap; }
+    .status { font-family:var(--mono); font-size:.85rem; }
+    .status.ok { color:var(--ok); }
+    .status.fail { color:var(--pink); }
+    .toolbar { display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; }
+    .aviso { border:1px solid var(--pink); color:var(--pink); border-radius:10px; padding:.6rem .9rem; font-size:.9rem; }
+    footer { margin-top:3rem; color:var(--muted); font-size:.85rem; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">// ecossistema</p>
+    <h1>OFS — Obsidian Fault Script</h1>
+    <p class="lead">Linguagem de programação do projeto OFS. Esta central reúne o que existe no ecossistema: o playground para testar código, o catálogo de bibliotecas, exercícios resolvidos e relatórios de desempenho.</p>
+  </header>
+
+  <nav class="sumario" aria-label="Seções">
+    <a href="#playground">Playground</a>
+    <a href="#catalogo">Bibliotecas</a>
+    <a href="#rosetta">Exercícios Rosetta</a>
+    <a href="#desempenho">Desempenho</a>
+  </nav>
+
+  <section id="playground">
+    <p class="eyebrow">01 — playground</p>
+    <h2>Escreva e execute OFS no navegador</h2>
+    <p class="sub">Editor com realce de sintaxe e 27 exemplos, rodando por WebAssembly.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Ofsplay</h3>
+        <p>Playground completo: editor, exemplos e execução no navegador.</p>
+        <a class="btn btn-primary" href="https://adamgabriel1.github.io/ofsplay/" target="_blank" rel="noopener noreferrer">Abrir playground ↗</a>
+      </article>
+      <article class="card">
+        <h3>Ofsplay no repositório</h3>
+        <p>Código-fonte, LIMITES.md e instruções para rodar o servidor local com o compilador nativo.</p>
+        <a class="btn" href="https://github.com/AdamGabriel1/ofsplay" target="_blank" rel="noopener noreferrer">Repositório ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="catalogo">
+    <p class="eyebrow">02 — bibliotecas</p>
+    <h2>Catálogo ofs-libs</h2>
+    <p class="sub"><span id="cat-total">—</span> pacotes publicados no gerenciador Quarry, com status e testes.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Catálogo online</h3>
+        <p>Lista, filtros e detalhes de cada pacote, com status de publicação.</p>
+        <a class="btn btn-primary" href="https://adamgabriel1.github.io/ofs-libs/catalogo/" target="_blank" rel="noopener noreferrer">Abrir catálogo ↗</a>
+      </article>
+      <article class="card">
+        <h3>Propor um pacote</h3>
+        <p>Gera o manifesto e os comandos para propor um pacote por pull request.</p>
+        <a class="btn" href="https://adamgabriel1.github.io/ofs-libs/catalogo/publicar.html" target="_blank" rel="noopener noreferrer">Publicar pacote ↗</a>
+      </article>
+    </div>
+    <div id="cat-lista" class="cards" style="margin-top:1rem"></div>
+  </section>
+
+  <section id="rosetta">
+    <p class="eyebrow">03 — exercícios</p>
+    <h2>Soluções Rosetta Code</h2>
+    <p class="sub">Cada exercício roda no navegador e a saída é comparada com o resultado esperado.</p>
+    <div id="ros-aviso" class="aviso" hidden>Os exercícios precisam de um servidor local (ou da versão publicada). Abra a central com <span class="mono">python3 -m http.server</span>.</div>
+    <div class="toolbar" style="margin:.75rem 0">
+      <button class="btn btn-primary" id="ros-todos" type="button">Executar todos</button>
+      <span id="ros-resumo" class="status muted"></span>
+    </div>
+    <div id="ros-lista"></div>
+  </section>
+
+  <section id="desempenho">
+    <p class="eyebrow">04 — desempenho</p>
+    <h2>Relatório ofsbench</h2>
+    <p class="sub">Medição de 12 programas da suíte do ofsbench: mediana de execuções, descartando a primeira.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Relatório HTML</h3>
+        <p>Gráfico de barras em SVG, gerado pelo ofsbench a partir da medição.</p>
+        <a class="btn btn-primary" href="relatorios/relatorio.html" target="_blank" rel="noopener noreferrer">Ver relatório ↗</a>
+      </article>
+      <article class="card">
+        <h3>Dados brutos</h3>
+        <p>Resultados em JSON, para comparar execuções futuras.</p>
+        <a class="btn" href="relatorios/resultados.json">resultados.json</a>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <p>Projeto comunitário de linguagem. Código sob Apache-2.0; ver NOTICE de cada repositório. Dados gerados por <span class="mono">build.mjs</span>.</p>
+  </footer>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
