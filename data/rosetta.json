@@ -1,0 +1,104 @@
+{
+  "exercicios": [
+    {
+      "nome": "anagram_check",
+      "codigo": "// Anagramas: duas palavras são anagramas se têm as mesmas letras com as mesmas contagens\nvein is_anagram(a: rune, b: rune) -> bool {\n    if (ofs_str_len(a) != ofs_str_len(b)) {\n        return false;\n    }\n    forge counts: Array<stone> = [];\n    cycle (forge k: stone = 0; k < 26; k++) {\n        ofs_array_push(counts, 0);\n    }\n    forge i: stone = 0;\n    while (i < ofs_str_len(a)) {\n        counts[ofs_str_char_at(a, i) - 97] += 1;\n        counts[ofs_str_char_at(b, i) - 97] -= 1;\n        i += 1;\n    }\n    cycle (x in counts) {\n        if (x != 0) {\n            return false;\n        }\n    }\n    return true;\n}\n\ncore main() {\n    echo(is_anagram(\"listen\", \"silent\"));\n    echo(is_anagram(\"rat\", \"car\"));\n    echo(is_anagram(\"apple\", \"papel\"));\n}\n",
+      "esperado": "true\nfalse\ntrue\n"
+    },
+    {
+      "nome": "binary_search",
+      "codigo": "// Solução própria: busca binária em array ordenado; devolve o índice ou -1\nvein busca(v: Array<stone>, alvo: stone) -> stone {\n    forge lo: stone = 0;\n    forge hi: stone = ofs_array_len(v) - 1;\n    while (lo <= hi) {\n        forge meio: stone = (lo + hi) / 2;\n        if (v[meio] == alvo) {\n            return meio;\n        } else if (v[meio] < alvo) {\n            lo = meio + 1;\n        } else {\n            hi = meio - 1;\n        }\n    }\n    return -1;\n}\n\ncore main() {\n    forge v: Array<stone> = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91];\n    echo(busca(v, 23));\n    echo(busca(v, 7));\n}\n",
+      "esperado": "5\n-1\n"
+    },
+    {
+      "nome": "bubble_sort",
+      "codigo": "// Solução própria: ordenação por bolha (bubble sort)\ncore main() {\n    forge v: Array<stone> = [5, 3, 8, 1, 9, 2];\n    forge n: stone = ofs_array_len(v);\n    cycle (forge i: stone = 0; i < n; i++) {\n        cycle (forge j: stone = 0; j < n - 1 - i; j++) {\n            if (v[j] > v[j + 1]) {\n                forge t: stone = v[j];\n                v[j] = v[j + 1];\n                v[j + 1] = t;\n            }\n        }\n    }\n    cycle (x in v) {\n        echo(x);\n    }\n}\n",
+      "esperado": "1\n2\n3\n5\n8\n9\n"
+    },
+    {
+      "nome": "collatz",
+      "codigo": "// Rosetta Code: Collatz sequence (steps for 27 to reach 1)\ncore main() {\n    forge n: stone = 27;\n    forge steps: stone = 0;\n    while (n != 1) {\n        if (n % 2 == 0) {\n            n = n / 2;\n        } else {\n            n = 3 * n + 1;\n        }\n        steps += 1;\n    }\n    echo(steps);\n}\n",
+      "esperado": "111\n"
+    },
+    {
+      "nome": "count_vowels",
+      "codigo": "// Contar vogais (a, e, i, o, u) numa string\nvein is_vowel(c: stone) -> bool {\n    return c == 97 || c == 101 || c == 105 || c == 111 || c == 117;\n}\n\ncore main() {\n    forge s: rune = \"programming language\";\n    forge total: stone = 0;\n    forge i: stone = 0;\n    while (i < ofs_str_len(s)) {\n        if (is_vowel(ofs_str_char_at(s, i))) {\n            total += 1;\n        }\n        i += 1;\n    }\n    echo(total);\n}\n",
+      "esperado": "7\n"
+    },
+    {
+      "nome": "digit_sum",
+      "codigo": "// Rosetta Code: Sum digits of an integer\ncore main() {\n    forge n: stone = 12345;\n    forge total: stone = 0;\n    while (n > 0) {\n        total += n % 10;\n        n = n / 10;\n    }\n    echo(total);\n}\n",
+      "esperado": "15\n"
+    },
+    {
+      "nome": "factorial",
+      "codigo": "// Rosetta Code: Factorial (iterative)\ncore main() {\n    forge n: stone = 10;\n    forge acc: stone = 1;\n    cycle (forge i = 2; i <= n; i++) {\n        acc = acc * i;\n    }\n    echo(acc);\n}\n",
+      "esperado": "3628800\n"
+    },
+    {
+      "nome": "fibonacci",
+      "codigo": "// Rosetta Code: Fibonacci sequence (first 10 terms)\ncore main() {\n    forge a: stone = 0;\n    forge b: stone = 1;\n    cycle (forge i = 0; i < 10; i++) {\n        echo(a);\n        forge t: stone = a + b;\n        a = b;\n        b = t;\n    }\n}\n",
+      "esperado": "0\n1\n1\n2\n3\n5\n8\n13\n21\n34\n"
+    },
+    {
+      "nome": "fizzbuzz",
+      "codigo": "// Rosetta Code: FizzBuzz\ncore main() {\n    cycle (forge i = 1; i <= 20; i++) {\n        if (i % 15 == 0) {\n            echo(\"FizzBuzz\");\n        } else if (i % 3 == 0) {\n            echo(\"Fizz\");\n        } else if (i % 5 == 0) {\n            echo(\"Buzz\");\n        } else {\n            echo(i);\n        }\n    }\n}\n",
+      "esperado": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\n"
+    },
+    {
+      "nome": "gcd",
+      "codigo": "// Rosetta Code: Greatest common divisor (Euclid)\nvein gcd(a: stone, b: stone) -> stone {\n    while (b != 0) {\n        forge r: stone = a % b;\n        a = b;\n        b = r;\n    }\n    return a;\n}\n\ncore main() {\n    echo(gcd(1071, 462));\n}\n",
+      "esperado": "21\n"
+    },
+    {
+      "nome": "hello_world",
+      "codigo": "// Rosetta Code: Hello world/Text\ncore main() {\n    echo(\"Hello world!\");\n}\n",
+      "esperado": "Hello world!\n"
+    },
+    {
+      "nome": "is_prime",
+      "codigo": "// Teste de primalidade por divisão até a raiz quadrada\nvein is_prime(n: stone) -> bool {\n    if (n < 2) {\n        return false;\n    }\n    forge d: stone = 2;\n    while (d * d <= n) {\n        if (n % d == 0) {\n            return false;\n        }\n        d += 1;\n    }\n    return true;\n}\n\ncore main() {\n    echo(is_prime(1));\n    echo(is_prime(2));\n    echo(is_prime(91));\n    echo(is_prime(97));\n    echo(is_prime(1000000007));\n}\n",
+      "esperado": "false\ntrue\nfalse\ntrue\ntrue\n"
+    },
+    {
+      "nome": "leap_year",
+      "codigo": "// Solução própria: ano bissexto (divisível por 4, exceto séculos não divisíveis por 400)\nvein bissexto(ano: stone) -> bool {\n    return (ano % 4 == 0 && ano % 100 != 0) || ano % 400 == 0;\n}\n\ncore main() {\n    echo(bissexto(1900));\n    echo(bissexto(2000));\n    echo(bissexto(2024));\n    echo(bissexto(2023));\n}\n",
+      "esperado": "false\ntrue\ntrue\nfalse\n"
+    },
+    {
+      "nome": "max_of_list",
+      "codigo": "// Maior elemento de uma lista\ncore main() {\n    forge nums: Array<stone> = [3, 17, 4, 9, 12, 1];\n    forge best: stone = nums[0];\n    cycle (x in nums) {\n        if (x > best) {\n            best = x;\n        }\n    }\n    echo(best);\n}\n",
+      "esperado": "17\n"
+    },
+    {
+      "nome": "palindrome",
+      "codigo": "// Solução própria: verifica se uma string é palíndromo\nvein is_palindrome(s: obsidian) -> bool {\n    forge n: stone = ofs_str_len(s);\n    cycle (forge i: stone = 0; i < n / 2; i++) {\n        if (ofs_str_substr(s, i, 1) != ofs_str_substr(s, n - 1 - i, 1)) {\n            return false;\n        }\n    }\n    return true;\n}\n\ncore main() {\n    echo(is_palindrome(\"racecar\"));\n    echo(is_palindrome(\"rosetta\"));\n}\n",
+      "esperado": "true\nfalse\n"
+    },
+    {
+      "nome": "pascal_row",
+      "codigo": "// Linha n do triângulo de Pascal (linha 0 = [1]), montada in-place de trás para frente\ncore main() {\n    forge n: stone = 5;\n    forge row: Array<stone> = [];\n    cycle (forge k: stone = 0; k <= n; k++) {\n        ofs_array_push(row, 1);\n    }\n    cycle (forge i: stone = 1; i < n; i++) {\n        cycle (forge j: stone = i; j >= 1; j--) {\n            row[j] = row[j] + row[j - 1];\n        }\n    }\n    forge line: rune = \"\";\n    cycle (x in row) {\n        line = line + ofs_stone_to_obsidian(x) + \" \";\n    }\n    echo(line);\n}\n",
+      "esperado": "1 5 10 10 5 1 \n"
+    },
+    {
+      "nome": "primes_up_to",
+      "codigo": "// Rosetta Code: Sieve of Eratosthenes (primes up to 30)\ncore main() {\n    forge limit: stone = 30;\n    cycle (forge n = 2; n <= limit; n++) {\n        forge prime: stone = 1;\n        cycle (forge d = 2; d * d <= n; d++) {\n            if (n % d == 0) {\n                prime = 0;\n                break;\n            }\n        }\n        if (prime == 1) {\n            echo(n);\n        }\n    }\n}\n",
+      "esperado": "2\n3\n5\n7\n11\n13\n17\n19\n23\n29\n"
+    },
+    {
+      "nome": "reverse_string",
+      "codigo": "// Solução própria: inverter uma string caractere a caractere\ncore main() {\n    forge s: obsidian = \"Rosetta Code\";\n    forge n: stone = ofs_str_len(s);\n    forge r: obsidian = \"\";\n    cycle (forge i: stone = n - 1; i >= 0; i--) {\n        r = r + ofs_str_substr(s, i, 1);\n    }\n    echo(r);\n}\n",
+      "esperado": "edoC attesoR\n"
+    },
+    {
+      "nome": "roman_numerals",
+      "codigo": "// Número inteiro para numeral romano (subtrativo: 4 = IV, 9 = IX...)\nvein to_roman(n: stone) -> rune {\n    forge vals: Array<stone> = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1];\n    forge syms: Array<rune> = [\"M\", \"CM\", \"D\", \"CD\", \"C\", \"XC\", \"L\", \"XL\", \"X\", \"IX\", \"V\", \"IV\", \"I\"];\n    forge result: rune = \"\";\n    forge i: stone = 0;\n    while (n > 0) {\n        if (n >= vals[i]) {\n            result = result + syms[i];\n            n = n - vals[i];\n        } else {\n            i += 1;\n        }\n    }\n    return result;\n}\n\ncore main() {\n    echo(to_roman(1994));\n    echo(to_roman(2024));\n    echo(to_roman(3999));\n}\n",
+      "esperado": "MCMXCIV\nMMXXIV\nMMMCMXCIX\n"
+    },
+    {
+      "nome": "sum_of_squares",
+      "codigo": "// Solução própria: soma dos quadrados de 1 a 10\ncore main() {\n    forge soma: stone = 0;\n    cycle (forge i: stone = 1; i <= 10; i++) {\n        soma += i * i;\n    }\n    echo(soma);\n}\n",
+      "esperado": "385\n"
+    }
+  ]
+}

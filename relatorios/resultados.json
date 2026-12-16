@@ -1,0 +1,348 @@
+{
+  "esquema": "ofsbench/1",
+  "gerado": "2026-12-16T17:53:01.794Z",
+  "ofs": {
+    "caminho": "ofs",
+    "versao": "ofs 3.0.0"
+  },
+  "maquina": {
+    "id": "generico-linux-x64-4cpus",
+    "plataforma": "linux",
+    "arquitetura": "x64",
+    "cpus": 4,
+    "memoria_mb": 3315,
+    "node": "v24.22.3"
+  },
+  "runs": 5,
+  "descartadas": 1,
+  "metricas": [
+    "analisar",
+    "executar"
+  ],
+  "resultados": [
+    {
+      "arquivo": "collections.ofs",
+      "analisar": {
+        "mediana_ms": 88.497,
+        "mad_ms": 20.749,
+        "min_ms": 73.461,
+        "max_ms": 149.763,
+        "amostras_ms": [
+          149.763,
+          85.15,
+          91.844,
+          73.461
+        ]
+      },
+      "executar": {
+        "mediana_ms": 115.38,
+        "mad_ms": 6.464,
+        "min_ms": 105.841,
+        "max_ms": 127.421,
+        "amostras_ms": [
+          127.421,
+          113.241,
+          117.519,
+          105.841
+        ]
+      }
+    },
+    {
+      "arquivo": "factorial.ofs",
+      "analisar": {
+        "mediana_ms": 110.952,
+        "mad_ms": 8.507,
+        "min_ms": 91.041,
+        "max_ms": 119.547,
+        "amostras_ms": [
+          91.041,
+          113.713,
+          108.191,
+          119.547
+        ]
+      },
+      "executar": {
+        "mediana_ms": 105.605,
+        "mad_ms": 10.801,
+        "min_ms": 75.906,
+        "max_ms": 115.834,
+        "amostras_ms": [
+          103.966,
+          115.834,
+          75.906,
+          107.244
+        ]
+      }
+    },
+    {
+      "arquivo": "fizzbuzz.ofs",
+      "analisar": {
+        "mediana_ms": 115.792,
+        "mad_ms": 9.894,
+        "min_ms": 94.185,
+        "max_ms": 123.197,
+        "amostras_ms": [
+          110.509,
+          94.185,
+          123.197,
+          121.075
+        ]
+      },
+      "executar": {
+        "mediana_ms": 101.03,
+        "mad_ms": 8.5,
+        "min_ms": 80.744,
+        "max_ms": 114.62,
+        "amostras_ms": [
+          101.092,
+          114.62,
+          100.967,
+          80.744
+        ]
+      }
+    },
+    {
+      "arquivo": "hello.ofs",
+      "analisar": {
+        "mediana_ms": 113.518,
+        "mad_ms": 5.53,
+        "min_ms": 105.817,
+        "max_ms": 120.806,
+        "amostras_ms": [
+          117.084,
+          120.806,
+          105.817,
+          109.952
+        ]
+      },
+      "executar": {
+        "mediana_ms": 111.154,
+        "mad_ms": 2.649,
+        "min_ms": 104.818,
+        "max_ms": 114.507,
+        "amostras_ms": [
+          114.507,
+          111.608,
+          110.699,
+          104.818
+        ]
+      }
+    },
+    {
+      "arquivo": "math_ops.ofs",
+      "analisar": {
+        "mediana_ms": 113.702,
+        "mad_ms": 6.561,
+        "min_ms": 93.855,
+        "max_ms": 118.788,
+        "amostras_ms": [
+          93.855,
+          118.788,
+          113.048,
+          114.357
+        ]
+      },
+      "executar": {
+        "mediana_ms": 107.941,
+        "mad_ms": 4.564,
+        "min_ms": 99.779,
+        "max_ms": 115.319,
+        "amostras_ms": [
+          109.298,
+          99.779,
+          115.319,
+          106.583
+        ]
+      }
+    },
+    {
+      "arquivo": "recursion.ofs",
+      "analisar": {
+        "mediana_ms": 119.045,
+        "mad_ms": 2.836,
+        "min_ms": 113.39,
+        "max_ms": 121.623,
+        "amostras_ms": [
+          121.623,
+          113.39,
+          117.489,
+          120.601
+        ]
+      },
+      "executar": {
+        "mediana_ms": 107.066,
+        "mad_ms": 2.365,
+        "min_ms": 105.672,
+        "max_ms": 113.537,
+        "amostras_ms": [
+          113.537,
+          105.672,
+          106.268,
+          107.864
+        ]
+      }
+    },
+    {
+      "arquivo": "small_ints.ofs",
+      "analisar": {
+        "mediana_ms": 103.637,
+        "mad_ms": 4.383,
+        "min_ms": 90.112,
+        "max_ms": 106.189,
+        "amostras_ms": [
+          104.364,
+          106.189,
+          90.112,
+          102.91
+        ]
+      },
+      "executar": {
+        "mediana_ms": 118.869,
+        "mad_ms": 10.99,
+        "min_ms": 98.318,
+        "max_ms": 128.216,
+        "amostras_ms": [
+          111.838,
+          98.318,
+          125.901,
+          128.216
+        ]
+      }
+    },
+    {
+      "arquivo": "string_ops.ofs",
+      "analisar": {
+        "mediana_ms": 116.366,
+        "mad_ms": 9.463,
+        "min_ms": 106.247,
+        "max_ms": 143.256,
+        "amostras_ms": [
+          116.787,
+          106.247,
+          115.944,
+          143.256
+        ]
+      },
+      "executar": {
+        "mediana_ms": 135.476,
+        "mad_ms": 39.707,
+        "min_ms": 122.304,
+        "max_ms": 262.206,
+        "amostras_ms": [
+          262.206,
+          144.939,
+          122.304,
+          126.012
+        ]
+      }
+    },
+    {
+      "arquivo": "structs.ofs",
+      "analisar": {
+        "mediana_ms": 145.066,
+        "mad_ms": 47.903,
+        "min_ms": 102.182,
+        "max_ms": 217.613,
+        "amostras_ms": [
+          102.182,
+          106.975,
+          183.157,
+          217.613
+        ]
+      },
+      "executar": {
+        "mediana_ms": 135.624,
+        "mad_ms": 10.755,
+        "min_ms": 122.001,
+        "max_ms": 159.452,
+        "amostras_ms": [
+          159.452,
+          138.408,
+          122.001,
+          132.84
+        ]
+      }
+    },
+    {
+      "arquivo": "type_cast.ofs",
+      "analisar": {
+        "mediana_ms": 100.995,
+        "mad_ms": 11.235,
+        "min_ms": 81.956,
+        "max_ms": 119.253,
+        "amostras_ms": [
+          97.174,
+          119.253,
+          81.956,
+          104.816
+        ]
+      },
+      "executar": {
+        "mediana_ms": 113.877,
+        "mad_ms": 1.903,
+        "min_ms": 111.565,
+        "max_ms": 117.494,
+        "amostras_ms": [
+          114.719,
+          113.034,
+          111.565,
+          117.494
+        ]
+      }
+    },
+    {
+      "arquivo": "variables.ofs",
+      "analisar": {
+        "mediana_ms": 115.48,
+        "mad_ms": 4.867,
+        "min_ms": 101.719,
+        "max_ms": 120.323,
+        "amostras_ms": [
+          120.323,
+          115.912,
+          115.048,
+          101.719
+        ]
+      },
+      "executar": {
+        "mediana_ms": 105.101,
+        "mad_ms": 5.096,
+        "min_ms": 97.114,
+        "max_ms": 116.948,
+        "amostras_ms": [
+          105.377,
+          104.825,
+          116.948,
+          97.114
+        ]
+      }
+    },
+    {
+      "arquivo": "while_loop.ofs",
+      "analisar": {
+        "mediana_ms": 108.051,
+        "mad_ms": 9.715,
+        "min_ms": 92.371,
+        "max_ms": 119.687,
+        "amostras_ms": [
+          113.822,
+          102.279,
+          92.371,
+          119.687
+        ]
+      },
+      "executar": {
+        "mediana_ms": 114.68,
+        "mad_ms": 3.075,
+        "min_ms": 105.448,
+        "max_ms": 116.171,
+        "amostras_ms": [
+          105.448,
+          116.171,
+          115.469,
+          113.891
+        ]
+      }
+    }
+  ]
+}

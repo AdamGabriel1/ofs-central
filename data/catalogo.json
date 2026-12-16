@@ -1,0 +1,844 @@
+{
+  "total": 77,
+  "pacotes": [
+    {
+      "nome": "regex",
+      "descricao": "Motor de expressoes regulares sem retrocesso (Thompson + Pike)",
+      "versao": "0.1.0",
+      "tags": [
+        "regex",
+        "text",
+        "parser"
+      ]
+    },
+    {
+      "nome": "pcombinator",
+      "descricao": "Biblioteca de parser combinators em OFS",
+      "versao": "0.1.0",
+      "tags": [
+        "parser",
+        "combinator",
+        "text"
+      ]
+    },
+    {
+      "nome": "ofsweb",
+      "descricao": "Microframework HTTP para OFS (MVP)",
+      "versao": "0.1.0",
+      "tags": [
+        "http",
+        "web",
+        "server",
+        "microframework"
+      ]
+    },
+    {
+      "nome": "websocket",
+      "descricao": "Servidor e cliente WebSocket (RFC 6455) em OFS, em loopback",
+      "versao": "0.2.0",
+      "tags": [
+        "websocket",
+        "network",
+        "rfc6455"
+      ]
+    },
+    {
+      "nome": "redis",
+      "descricao": "Cliente Redis RESP2 com comandos de alto nivel",
+      "versao": "0.1.0",
+      "tags": [
+        "redis",
+        "database",
+        "resp",
+        "network"
+      ]
+    },
+    {
+      "nome": "codificacao",
+      "descricao": "Base64 (RFC 4648) e SHA-1 (FIPS 180-4) sobre bytes",
+      "versao": "0.2.0",
+      "tags": [
+        "base64",
+        "sha1",
+        "hash",
+        "encoding"
+      ]
+    },
+    {
+      "nome": "semver",
+      "descricao": "Versoes e faixas semver (MAJOR.MINOR.PATCH, ^, ~, comparadores)",
+      "versao": "0.1.1",
+      "tags": [
+        "semver",
+        "version",
+        "range"
+      ]
+    },
+    {
+      "nome": "toml",
+      "descricao": "Subconjunto de TOML para ofs.claim e configs simples",
+      "versao": "0.1.0",
+      "tags": [
+        "toml",
+        "config",
+        "parser"
+      ]
+    },
+    {
+      "nome": "ofstest",
+      "descricao": "Harness de testes em OFS com PASS/FAIL e resumo",
+      "versao": "0.1.0",
+      "tags": [
+        "test",
+        "harness"
+      ]
+    },
+    {
+      "nome": "templates",
+      "descricao": "Substituição de {{campos}} em texto, com escape HTML por padrão",
+      "versao": "0.1.0",
+      "tags": [
+        "template",
+        "html",
+        "text"
+      ]
+    },
+    {
+      "nome": "lru",
+      "descricao": "Cache LRU de tamanho limitado",
+      "versao": "0.1.0",
+      "tags": [
+        "cache",
+        "lru",
+        "data-structure"
+      ]
+    },
+    {
+      "nome": "cli",
+      "descricao": "Leitura de argumentos de linha de comando",
+      "versao": "0.1.0",
+      "tags": [
+        "cli",
+        "args",
+        "flags"
+      ]
+    },
+    {
+      "nome": "url",
+      "descricao": "Percent-encoding, decodificacao estrita e divisao de URL e query",
+      "versao": "0.1.1",
+      "tags": [
+        "url",
+        "parser",
+        "web"
+      ]
+    },
+    {
+      "nome": "csv",
+      "descricao": "Leitura e escrita de CSV (RFC 4180)",
+      "versao": "0.1.0",
+      "tags": [
+        "csv",
+        "parser",
+        "data"
+      ]
+    },
+    {
+      "nome": "log",
+      "descricao": "Logger com niveis, texto ou JSON, campos e redacao de sensiveis",
+      "versao": "0.1.0",
+      "tags": [
+        "log",
+        "logging",
+        "observability"
+      ]
+    },
+    {
+      "nome": "retry",
+      "descricao": "Retry com backoff exponencial, jitter e prazo absoluto",
+      "versao": "0.1.1",
+      "tags": [
+        "retry",
+        "backoff",
+        "network"
+      ]
+    },
+    {
+      "nome": "uuid",
+      "descricao": "UUID v4 e v7 com validacao, sobre random.secure_bytes da stdlib",
+      "versao": "0.1.0",
+      "tags": [
+        "uuid",
+        "id",
+        "random"
+      ]
+    },
+    {
+      "nome": "ratelimit",
+      "descricao": "Token bucket por chave, com estado limitado (usa lru)",
+      "versao": "0.1.1",
+      "tags": [
+        "ratelimit",
+        "throttle",
+        "rate"
+      ]
+    },
+    {
+      "nome": "jwt",
+      "descricao": "JWT HS256: assina e verifica com HMAC-SHA256, exp e comparacao em tempo constante",
+      "versao": "0.1.0",
+      "tags": [
+        "jwt",
+        "auth",
+        "token",
+        "hmac"
+      ]
+    },
+    {
+      "nome": "hmac",
+      "descricao": "HMAC-SHA256 (RFC 2104) sobre o sha256 da stdlib, com comparacao em tempo constante",
+      "versao": "0.1.0",
+      "tags": [
+        "hmac",
+        "sha256",
+        "crypto"
+      ]
+    },
+    {
+      "nome": "migra",
+      "descricao": "Migracoes versionadas para sqlite, cada uma em transacao",
+      "versao": "0.1.1",
+      "tags": [
+        "sqlite",
+        "migration",
+        "database"
+      ]
+    },
+    {
+      "nome": "datas",
+      "descricao": "Parser e formatacao de datas ISO 8601 (AAAA-MM-DD, com hora HH:MM:SS e Z), com ano bissexto",
+      "versao": "0.1.0",
+      "tags": [
+        "data",
+        "iso8601",
+        "parser",
+        "tempo"
+      ]
+    },
+    {
+      "nome": "glob",
+      "descricao": "Casamento de caminho com padrao glob (*, **, ?) e listagem de arquivos por padrao",
+      "versao": "0.1.0",
+      "tags": [
+        "glob",
+        "path",
+        "match",
+        "files"
+      ]
+    },
+    {
+      "nome": "slug",
+      "descricao": "Texto para slug de URL: minusculas, sem acentos, separadores em um unico traco",
+      "versao": "0.1.0",
+      "tags": [
+        "slug",
+        "url",
+        "texto"
+      ]
+    },
+    {
+      "nome": "heap",
+      "descricao": "Fila de prioridade binaria minima (min-heap) para stone",
+      "versao": "0.1.0",
+      "tags": [
+        "heap",
+        "priority-queue",
+        "min-heap"
+      ]
+    },
+    {
+      "nome": "ini",
+      "descricao": "Leitura de arquivos INI e .env (secoes, chave = valor, comentarios, aspas)",
+      "versao": "0.1.0",
+      "tags": [
+        "ini",
+        "env",
+        "config",
+        "parser"
+      ]
+    },
+    {
+      "nome": "sha512",
+      "descricao": "SHA-512 (FIPS 180-4) sobre bytes e strings, saida em hex minusculo",
+      "versao": "0.1.0",
+      "tags": [
+        "sha512",
+        "hash",
+        "crypto",
+        "fips"
+      ]
+    },
+    {
+      "nome": "markdown",
+      "descricao": "Subconjunto de Markdown para HTML (titulos, listas, codigo, enfase, links seguros)",
+      "versao": "0.1.0",
+      "tags": [
+        "markdown",
+        "html",
+        "texto"
+      ]
+    },
+    {
+      "nome": "cron",
+      "descricao": "Expressoes cron de 5 campos e proximo disparo em UTC (sem fusos)",
+      "versao": "0.1.0",
+      "tags": [
+        "cron",
+        "agendamento",
+        "tempo",
+        "utc"
+      ]
+    },
+    {
+      "nome": "oop",
+      "descricao": "Padroes de POO para OFS: classes, heranca por composicao, habit, decorators com geode e geradores como maquina de estados",
+      "versao": "0.1.0",
+      "tags": [
+        "oop",
+        "classes",
+        "habit",
+        "interface",
+        "decorator",
+        "generator"
+      ]
+    },
+    {
+      "nome": "compressao",
+      "descricao": "Compressao e descompressao: zlib, gzip e deflate cru (RFC 1950/1951/1952)",
+      "versao": "0.1.0",
+      "tags": [
+        "compressao",
+        "zlib",
+        "gzip",
+        "deflate"
+      ]
+    },
+    {
+      "nome": "sqlcli",
+      "descricao": "CLI de consultas SELECT em sqlite, com migrações via migra",
+      "versao": "0.1.1",
+      "tags": [
+        "sqlite",
+        "cli",
+        "database"
+      ]
+    },
+    {
+      "nome": "docsite",
+      "descricao": "Gera um site estático com índice e página por pacote a partir dos README",
+      "versao": "0.1.0",
+      "tags": [
+        "docs",
+        "site",
+        "markdown"
+      ]
+    },
+    {
+      "nome": "multipart",
+      "descricao": "Parser de multipart/form-data (upload de arquivos) sobre bytes, para o ofsweb",
+      "versao": "0.1.0",
+      "tags": [
+        "http",
+        "multipart",
+        "form-data",
+        "upload"
+      ]
+    },
+    {
+      "nome": "oes-odl",
+      "descricao": "Compila arquivos .oes para CSS e .odl para HTML5 pelas ferramentas oesc e odlc do ofs",
+      "versao": "0.1.0",
+      "tags": [
+        "oes",
+        "odl",
+        "css",
+        "html",
+        "compilador"
+      ]
+    },
+    {
+      "nome": "hex",
+      "descricao": "Codificacao e decodificacao hexadecimal (base16) de bytes para stone",
+      "versao": "0.1.0",
+      "tags": [
+        "hex",
+        "base16",
+        "encoding"
+      ]
+    },
+    {
+      "nome": "levenshtein",
+      "descricao": "Distancia de edicao (Levenshtein) por caractere Unicode, com limite maximo e busca de candidatos proximos",
+      "versao": "0.1.0",
+      "tags": [
+        "levenshtein",
+        "distancia-de-edicao",
+        "busca-aproximada",
+        "fuzzy"
+      ]
+    },
+    {
+      "nome": "random",
+      "descricao": "Bytes aleatorios seguros e tokens hex/urlsafe sobre random.secure_bytes da stdlib",
+      "versao": "0.1.0",
+      "tags": [
+        "random",
+        "token",
+        "csprng",
+        "jwt",
+        "sessao"
+      ]
+    },
+    {
+      "nome": "texto-unicode",
+      "descricao": "Validacao UTF-8, contagem de code points e grafemas simples, decodificacao e codificacao de code points",
+      "versao": "0.1.0",
+      "tags": [
+        "unicode",
+        "utf8",
+        "texto",
+        "code-point"
+      ]
+    },
+    {
+      "nome": "tabela",
+      "descricao": "Impressao de tabelas alinhadas em texto (grade ASCII, alinhamento por coluna) para stone",
+      "versao": "0.1.0",
+      "tags": [
+        "tabela",
+        "tabela-texto",
+        "terminal",
+        "alinhamento"
+      ]
+    },
+    {
+      "nome": "yaml",
+      "descricao": "Subconjunto de YAML (mapas, listas e escalares) para stone",
+      "versao": "0.1.0",
+      "tags": [
+        "yaml",
+        "config",
+        "parser"
+      ]
+    },
+    {
+      "nome": "env",
+      "descricao": "Carrega .env com precedencia sistema > arquivo e interpolacao ${NOME}",
+      "versao": "0.1.0",
+      "tags": [
+        "env",
+        "config",
+        "dotenv"
+      ]
+    },
+    {
+      "nome": "estatistica",
+      "descricao": "Media, variancia, desvio padrao, minimo, maximo, mediana e percentis para stone",
+      "versao": "0.1.0",
+      "tags": [
+        "estatistica",
+        "media",
+        "desvio",
+        "percentil",
+        "mediana"
+      ]
+    },
+    {
+      "nome": "diff",
+      "descricao": "Diferenca entre textos e linhas pelo algoritmo de Myers, com operacoes igual/inserir/remover e formato unificado simples",
+      "versao": "0.1.0",
+      "tags": [
+        "diff",
+        "myers",
+        "texto",
+        "linhas",
+        "unificado"
+      ]
+    },
+    {
+      "nome": "msgpack",
+      "descricao": "Serializacao binaria MessagePack (pack e unpack) sobre Array<stone> de bytes",
+      "versao": "0.1.0",
+      "tags": [
+        "msgpack",
+        "serialization",
+        "binary",
+        "redis",
+        "websocket"
+      ]
+    },
+    {
+      "nome": "tar",
+      "descricao": "Leitura e escrita de arquivos tar (formato ustar) sobre memoria crua, sem gzip",
+      "versao": "0.1.0",
+      "tags": [
+        "tar",
+        "ustar",
+        "archive"
+      ]
+    },
+    {
+      "nome": "sqlite",
+      "descricao": "Cliente sqlite para uso local e testes: abrir, executar, consultar com parametros vinculados",
+      "versao": "0.1.0",
+      "tags": [
+        "sqlite",
+        "database",
+        "cliente"
+      ]
+    },
+    {
+      "nome": "static",
+      "descricao": "Resolve arquivos estaticos de uma pasta com Content-Type, ETag e Cache-Control, bloqueando path traversal",
+      "versao": "0.1.0",
+      "tags": [
+        "static",
+        "http",
+        "files",
+        "mime",
+        "etag"
+      ]
+    },
+    {
+      "nome": "http-cliente",
+      "descricao": "Cliente HTTP/1.1 em texto (sem TLS) com GET, POST, cabecalhos, prazo e redirecionamento",
+      "versao": "0.1.0",
+      "tags": [
+        "http",
+        "client",
+        "network",
+        "redirect",
+        "timeout"
+      ]
+    },
+    {
+      "nome": "json",
+      "descricao": "JSON com linha e coluna nos erros de parse e leitura de campo com validacao de tipo, sobre a stdlib json.ofs",
+      "versao": "0.1.0",
+      "tags": [
+        "json",
+        "parse",
+        "erro",
+        "validacao"
+      ]
+    },
+    {
+      "nome": "cor-terminal",
+      "descricao": "Sequencias ANSI de estilo e cor para terminal (negrito, sublinhado, 256 cores, reset) com modo ligado/desligado definido pelo chamador",
+      "versao": "0.1.0",
+      "tags": [
+        "terminal",
+        "ansi",
+        "cor",
+        "estilo",
+        "256-cores"
+      ]
+    },
+    {
+      "nome": "caminho",
+      "descricao": "Manipulacao de caminhos com \"/\" para stone: juntar, normalizar, diretorio, nome e extensao",
+      "versao": "0.1.0",
+      "tags": [
+        "caminho",
+        "path",
+        "arquivo",
+        "extensao"
+      ]
+    },
+    {
+      "nome": "processo",
+      "descricao": "Executa comando externo com argumentos em lista, captura stdout, stderr, codigo, duracao e tempo limite",
+      "versao": "0.1.0",
+      "tags": [
+        "processo",
+        "process",
+        "subprocesso",
+        "timeout"
+      ]
+    },
+    {
+      "nome": "frontmatter",
+      "descricao": "Separa o bloco inicial \"---\" (metadados YAML) do corpo Markdown, devolvendo metadados e corpo",
+      "versao": "0.1.0",
+      "tags": [
+        "frontmatter",
+        "markdown",
+        "yaml",
+        "metadados"
+      ]
+    },
+    {
+      "nome": "https-cliente",
+      "descricao": "Cliente HTTPS/1.1 com OpenSSL do sistema (GET e POST), estende http-cliente",
+      "versao": "0.1.0",
+      "tags": [
+        "https",
+        "tls",
+        "client",
+        "network",
+        "openssl"
+      ]
+    },
+    {
+      "nome": "link-codigo",
+      "descricao": "Codifica programa-fonte em fragmento de URL (zlib + base64url) e decodifica de volta",
+      "versao": "0.1.0",
+      "tags": [
+        "url",
+        "compressao",
+        "base64url",
+        "compartilhar"
+      ]
+    },
+    {
+      "nome": "patch",
+      "descricao": "Aplica um diff unificado a um texto (inverso de diff), sem fuzzy matching; recusa texto com byte nulo quando a entrada chega com comprimento (limite em README)",
+      "versao": "0.1.0",
+      "tags": [
+        "patch",
+        "diff",
+        "unificado",
+        "texto"
+      ]
+    },
+    {
+      "nome": "progresso",
+      "descricao": "Barra de progresso, percentual e spinner para saida de terminal; animacao so com tty informado pelo chamador",
+      "versao": "0.1.0",
+      "tags": [
+        "progresso",
+        "barra",
+        "spinner",
+        "terminal",
+        "cli"
+      ]
+    },
+    {
+      "nome": "schema",
+      "descricao": "Validacao declarativa de estruturas achatadas (tipos, obrigatorios, opcionais, listas) com erro por caminho",
+      "versao": "0.1.0",
+      "tags": [
+        "schema",
+        "validacao",
+        "json",
+        "ferramentas"
+      ]
+    },
+    {
+      "nome": "sse",
+      "descricao": "Leitura e escrita de frames Server-Sent Events (data, event, id, retry, comentarios)",
+      "versao": "0.1.0",
+      "tags": [
+        "sse",
+        "eventos",
+        "streaming",
+        "web"
+      ]
+    },
+    {
+      "nome": "tokens",
+      "descricao": "Estimativa aproximada de tokens (ceil(code_points / 4)) e truncamento em fronteira de code point. Nao e o tokenizador de nenhum modelo",
+      "versao": "0.1.0",
+      "tags": [
+        "tokens",
+        "contexto",
+        "llm",
+        "estimativa",
+        "truncar"
+      ]
+    },
+    {
+      "nome": "vetores",
+      "descricao": "Produto escalar, norma, similaridade cosseno e top-k sobre listas de f64 para stone",
+      "versao": "0.1.0",
+      "tags": [
+        "vetores",
+        "produto escalar",
+        "norma",
+        "cosseno",
+        "top-k",
+        "similaridade"
+      ]
+    },
+    {
+      "nome": "colecoes",
+      "descricao": "Fila FIFO, pilha LIFO e conjunto para stone e obsidian",
+      "versao": "0.1.0",
+      "tags": [
+        "fila",
+        "pilha",
+        "conjunto",
+        "queue",
+        "stack",
+        "set"
+      ]
+    },
+    {
+      "nome": "bench",
+      "descricao": "Mede a duracao de uma execucao de funcao em ms (chrono.mono_ms)",
+      "versao": "0.1.0",
+      "tags": [
+        "bench",
+        "tempo",
+        "medicao"
+      ]
+    },
+    {
+      "nome": "cookies-assinados",
+      "descricao": "Cookie valor.assinatura com HMAC-SHA256 (hex) e comparacao em tempo constante; chave vem do chamador",
+      "versao": "0.1.0",
+      "tags": [
+        "cookie",
+        "hmac",
+        "auth",
+        "sessao"
+      ]
+    },
+    {
+      "nome": "senha",
+      "descricao": "PBKDF2-HMAC-SHA256 (RFC 8018) para derivar e verificar senhas, com comparacao em tempo constante",
+      "versao": "0.1.0",
+      "tags": [
+        "senha",
+        "pbkdf2",
+        "hmac",
+        "sha256",
+        "crypto"
+      ]
+    },
+    {
+      "nome": "eventos",
+      "descricao": "Assinatura e emissao de eventos por topico, sincrono",
+      "versao": "0.1.0",
+      "tags": [
+        "eventos",
+        "pubsub",
+        "observer"
+      ]
+    },
+    {
+      "nome": "xml",
+      "descricao": "Parser XML minimo e escrita com escape",
+      "versao": "0.1.0",
+      "tags": [
+        "xml",
+        "parser",
+        "data-format"
+      ]
+    },
+    {
+      "nome": "grafo",
+      "descricao": "Grafo dirigido com pesos: BFS, DFS, Dijkstra e ordenacao topologica",
+      "versao": "0.1.0",
+      "tags": [
+        "grafo",
+        "graph",
+        "dijkstra",
+        "bfs",
+        "dfs",
+        "topological-sort"
+      ]
+    },
+    {
+      "nome": "arvore-ordenada",
+      "descricao": "Mapa ordenado por chave (texto) em memoria, sobre arvore AVL, com busca por intervalo",
+      "versao": "0.1.0",
+      "tags": [
+        "arvore",
+        "avl",
+        "mapa-ordenado",
+        "intervalo",
+        "data-structure"
+      ]
+    },
+    {
+      "nome": "i18n",
+      "descricao": "Catalogo de mensagens por idioma, plural simples e formato de numero",
+      "versao": "0.1.0",
+      "tags": [
+        "i18n",
+        "idioma",
+        "mensagens",
+        "plural",
+        "formato"
+      ]
+    },
+    {
+      "nome": "zip",
+      "descricao": "Leitura de arquivo zip sobre bytes: lista entradas e extrai com CRC-32 (stored e deflate)",
+      "versao": "0.1.0",
+      "tags": [
+        "zip",
+        "arquivo",
+        "compressao",
+        "deflate"
+      ]
+    },
+    {
+      "nome": "kv-arquivo",
+      "descricao": "Chave-valor em arquivo de log com CRC-32 e compactacao",
+      "versao": "0.1.0",
+      "tags": [
+        "armazenamento",
+        "chave-valor",
+        "arquivo",
+        "log"
+      ]
+    },
+    {
+      "nome": "totp",
+      "descricao": "TOTP (RFC 6238) com HMAC-SHA256 e base32 (RFC 4648), janela de verificacao +-1",
+      "versao": "0.1.0",
+      "tags": [
+        "totp",
+        "otp",
+        "2fa",
+        "base32",
+        "rfc6238"
+      ]
+    },
+    {
+      "nome": "csrf",
+      "descricao": "Tokens CSRF sem estado: valor aleatorio + HMAC-SHA256 ligado a uma sessao; chave vem do chamador",
+      "versao": "0.1.0",
+      "tags": [
+        "csrf",
+        "hmac",
+        "auth",
+        "formulario"
+      ]
+    },
+    {
+      "nome": "cors",
+      "descricao": "Cabecalhos CORS de resposta e pre-voo OPTIONS, por politica do chamador (funcao pura)",
+      "versao": "0.1.0",
+      "tags": [
+        "cors",
+        "http",
+        "headers",
+        "security"
+      ]
+    },
+    {
+      "nome": "proptest",
+      "descricao": "Testes baseados em propriedades com geradores e encolhimento (shrink) de inteiro e texto",
+      "versao": "0.1.0",
+      "tags": [
+        "teste",
+        "propriedade",
+        "fuzz",
+        "shrink"
+      ]
+    }
+  ]
+}
