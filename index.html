@@ -40,6 +40,7 @@
     .status.fail { color:var(--pink); }
     .toolbar { display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; }
     .aviso { border:1px solid var(--pink); color:var(--pink); border-radius:10px; padding:.6rem .9rem; font-size:.9rem; }
+    .grafico { min-height:120px; margin:.5rem 0; }
     footer { margin-top:3rem; color:var(--muted); font-size:.85rem; }
   </style>
 </head>
@@ -56,6 +57,7 @@
     <a href="#catalogo">Bibliotecas</a>
     <a href="#rosetta">Exercícios Rosetta</a>
     <a href="#desempenho">Desempenho</a>
+    <a href="#historico">Histórico</a>
   </nav>
 
   <section id="playground">
@@ -121,6 +123,28 @@
         <h3>Dados brutos</h3>
         <p>Resultados em JSON, para comparar execuções futuras.</p>
         <a class="btn" href="relatorios/resultados.json">resultados.json</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="historico">
+    <p class="eyebrow">05 — histórico</p>
+    <h2>Desempenho ao longo dos commits</h2>
+    <p class="sub">Cada commit em <span class="mono">main</span> é medido por um workflow do GitHub Actions e gravado num <span class="mono">historico.json</span>. O gráfico mostra a soma das medianas dos programas (menor é melhor). Em runners compartilhados há variação entre execuções.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Linguagem OFS</h3>
+        <p>Suíte do ofsbench, compilador construído a partir do código-fonte do fork.</p>
+        <div id="hist-linguagem" class="grafico"></div>
+        <p class="mono muted" id="hist-linguagem-info"></p>
+        <a class="btn" href="https://github.com/AdamGabriel1/Obsidian-Fault-Script/tree/bench-historico" target="_blank" rel="noopener noreferrer">historico.json ↗</a>
+      </article>
+      <article class="card">
+        <h3>Bibliotecas (ofs-libs)</h3>
+        <p>Programas da pasta bench/ que usam semver, url e csv.</p>
+        <div id="hist-libs" class="grafico"></div>
+        <p class="mono muted" id="hist-libs-info"></p>
+        <a class="btn" href="https://github.com/AdamGabriel1/ofs-libs/tree/bench-historico" target="_blank" rel="noopener noreferrer">historico.json ↗</a>
       </article>
     </div>
   </section>
