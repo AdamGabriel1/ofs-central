@@ -1,5 +1,5 @@
 {
-  "total": 77,
+  "total": 169,
   "pacotes": [
     {
       "nome": "regex",
@@ -838,6 +838,1011 @@
         "propriedade",
         "fuzz",
         "shrink"
+      ]
+    },
+    {
+      "nome": "binario",
+      "descricao": "Leitura e escrita de inteiros e bytes em buffers crus, com endianness, offset e verificacao de limites",
+      "versao": "0.1.0",
+      "tags": [
+        "binario",
+        "bytes",
+        "endian",
+        "buffer"
+      ]
+    },
+    {
+      "nome": "jsonl",
+      "descricao": "JSON Lines: leitura e escrita com o numero da linha no erro de parse",
+      "versao": "0.1.0",
+      "tags": [
+        "jsonl",
+        "json",
+        "lines",
+        "parser"
+      ]
+    },
+    {
+      "nome": "pdf",
+      "descricao": "Geracao de PDF 1.4 (subconjunto): paginas, texto, linhas, retangulos, fontes padrao e xref com offsets corretos",
+      "versao": "0.1.0",
+      "tags": [
+        "pdf",
+        "documento",
+        "geracao",
+        "report"
+      ]
+    },
+    {
+      "nome": "base32",
+      "descricao": "Base32 (RFC 4648) com e sem padding e a variante Extended Hex, com decodificacao canonica estrita",
+      "versao": "0.1.0",
+      "tags": [
+        "base32",
+        "rfc4648",
+        "encoding"
+      ]
+    },
+    {
+      "nome": "hkdf",
+      "descricao": "Derivacao de chaves HKDF (RFC 5869) com HMAC-SHA-256: extract e expand, saida em hex",
+      "versao": "0.1.0",
+      "tags": [
+        "hkdf",
+        "rfc5869",
+        "kdf",
+        "criptografia"
+      ]
+    },
+    {
+      "nome": "mime-tipos",
+      "descricao": "Tipos MIME por extensao, extensoes por tipo, texto/binario e validacao estrutural (RFC 6838)",
+      "versao": "0.1.0",
+      "tags": [
+        "mime",
+        "media-type",
+        "rfc6838"
+      ]
+    },
+    {
+      "nome": "form-urlencoded",
+      "descricao": "application/x-www-form-urlencoded (WHATWG): codifica e decodifica com chaves repetidas, espaco como + e %XX",
+      "versao": "0.1.0",
+      "tags": [
+        "form",
+        "urlencoded",
+        "web",
+        "whatwg"
+      ]
+    },
+    {
+      "nome": "arquivo-atomico",
+      "descricao": "Gravacao atomica de arquivo: temporario no mesmo diretorio e renomeacao, com validacao do destino",
+      "versao": "0.1.0",
+      "tags": [
+        "arquivo",
+        "atomico",
+        "rename",
+        "io"
+      ]
+    },
+    {
+      "nome": "temporario",
+      "descricao": "Arquivos e diretorios temporarios com nomes unicos (entropia) e remocao restrita ao proprio escopo",
+      "versao": "0.1.0",
+      "tags": [
+        "temporario",
+        "tmp",
+        "arquivo",
+        "seguranca"
+      ]
+    },
+    {
+      "nome": "ip-rede",
+      "descricao": "Valida e normaliza IPv4/IPv6, parse de CIDR e pertencimento a rede (RFC 791/4291/4632)",
+      "versao": "0.1.0",
+      "tags": [
+        "ip",
+        "cidr",
+        "rede",
+        "rfc4291"
+      ]
+    },
+    {
+      "nome": "negociacao-http",
+      "descricao": "Interpreta Accept, Accept-Language e Accept-Encoding com pesos q (RFC 9110)",
+      "versao": "0.1.0",
+      "tags": [
+        "http",
+        "negociacao",
+        "accept",
+        "rfc9110"
+      ]
+    },
+    {
+      "nome": "cache-http",
+      "descricao": "Interpreta Cache-Control, Expires, ETag e Last-Modified e calcula validade (RFC 9111)",
+      "versao": "0.1.0",
+      "tags": [
+        "http",
+        "cache",
+        "rfc9111",
+        "validade"
+      ]
+    },
+    {
+      "nome": "fs-walk",
+      "descricao": "Percorre diretorios recursivamente com filtros de inclusao e exclusao (glob), listando arquivos, pastas e tamanho",
+      "versao": "0.1.0",
+      "tags": [
+        "fs",
+        "walk",
+        "diretorio",
+        "glob"
+      ]
+    },
+    {
+      "nome": "snapshot",
+      "descricao": "Testes de snapshot com arquivo de referencia: comparacao com diff na falha e atualizacao apenas explicita",
+      "versao": "0.1.0",
+      "tags": [
+        "teste",
+        "snapshot",
+        "diff"
+      ]
+    },
+    {
+      "nome": "fixtures",
+      "descricao": "Carrega dados de teste (texto e bytes) de uma pasta padrao, com conferencia de existencia",
+      "versao": "0.1.0",
+      "tags": [
+        "teste",
+        "fixture",
+        "dados"
+      ]
+    },
+    {
+      "nome": "trie",
+      "descricao": "Arvore de prefixos para busca exata e autocomplete por prefixo",
+      "versao": "0.1.0",
+      "tags": [
+        "trie",
+        "prefixo",
+        "autocomplete",
+        "busca"
+      ]
+    },
+    {
+      "nome": "normalizacao-unicode",
+      "descricao": "Normalizacao Unicode NFC, NFD, NFKC e NFKD (UAX #15) com tabelas embutidas (Unicode 15.0.0)",
+      "versao": "0.1.0",
+      "tags": [
+        "unicode",
+        "normalizacao",
+        "nfc",
+        "nfkd",
+        "uax15"
+      ]
+    },
+    {
+      "nome": "entrada-terminal",
+      "descricao": "Perguntas, confirmacoes, selecao de opcoes e leitura de senha (que recusa sem controle de eco) no terminal",
+      "versao": "0.1.0",
+      "tags": [
+        "terminal",
+        "prompt",
+        "cli",
+        "interativo"
+      ]
+    },
+    {
+      "nome": "qrcode",
+      "descricao": "Geracao de QR Code (ISO/IEC 18004) em modo byte, niveis L/M/Q/H, versoes 1 a 10, com matriz, ASCII e SVG",
+      "versao": "0.1.0",
+      "tags": [
+        "qrcode",
+        "iso18004",
+        "matriz",
+        "svg"
+      ]
+    },
+    {
+      "nome": "smtp-cliente",
+      "descricao": "Cliente SMTP (RFC 5321) com STARTTLS (RFC 3207) sobre OpenSSL e AUTH LOGIN/PLAIN (RFC 4954); credenciais so dentro de TLS",
+      "versao": "0.1.0",
+      "tags": [
+        "smtp",
+        "email",
+        "tls",
+        "starttls",
+        "network"
+      ]
+    },
+    {
+      "nome": "ed25519",
+      "descricao": "Assinaturas Ed25519 (RFC 8032) sobre OpenSSL do sistema: gerar chaves, assinar e verificar com vetores oficiais",
+      "versao": "0.1.0",
+      "tags": [
+        "ed25519",
+        "assinatura",
+        "criptografia",
+        "rfc8032"
+      ]
+    },
+    {
+      "nome": "json-resposta",
+      "descricao": "Extrai o primeiro objeto/array JSON valido de um texto livre (cerca ```json, prosa), com erro e posicao quando nao ha JSON valido",
+      "versao": "0.1.0",
+      "tags": [
+        "json",
+        "resposta",
+        "modelo",
+        "extracao"
+      ]
+    },
+    {
+      "nome": "etl",
+      "descricao": "Pipeline de extracao, transformacao e carga em etapas declaradas: csv, filtra, renomeia, json e sqlite",
+      "versao": "0.1.0",
+      "tags": [
+        "etl",
+        "pipeline",
+        "csv",
+        "json",
+        "sqlite"
+      ]
+    },
+    {
+      "nome": "decimal",
+      "descricao": "Decimal de escala fixa (inteiro com escala) para valores monetarios, sem float",
+      "versao": "0.1.0",
+      "tags": [
+        "decimal",
+        "dinheiro",
+        "moeda",
+        "monetario",
+        "escala"
+      ]
+    },
+    {
+      "nome": "fila-trabalhos",
+      "descricao": "Fila de trabalhos em memoria com trabalhadores, tentativas (retry) e agendamento (cron)",
+      "versao": "0.1.0",
+      "tags": [
+        "fila",
+        "trabalhos",
+        "jobs",
+        "queue",
+        "retry",
+        "cron",
+        "agendamento"
+      ]
+    },
+    {
+      "nome": "maquina-estados",
+      "descricao": "Maquina de estados com tabela de transicoes; recusa transicao invalida sem mudar de estado",
+      "versao": "0.1.0",
+      "tags": [
+        "maquina",
+        "estados",
+        "transicoes",
+        "fsm"
+      ]
+    },
+    {
+      "nome": "mqtt",
+      "descricao": "Cliente MQTT 3.1.1 sobre TCP (QoS 0, sem TLS): CONNECT, PUBLISH, SUBSCRIBE, PINGREQ e DISCONNECT",
+      "versao": "0.1.0",
+      "tags": [
+        "mqtt",
+        "iot",
+        "network",
+        "tcp",
+        "pubsub"
+      ]
+    },
+    {
+      "nome": "lumina",
+      "descricao": "Lexer, parser, maquina virtual e ferramentas do Lumina escritos em OFS",
+      "versao": "0.1.0",
+      "tags": [
+        "lumina",
+        "lexer",
+        "parser",
+        "vm",
+        "compilador"
+      ]
+    },
+    {
+      "nome": "aead",
+      "descricao": "Cifra autenticada ChaCha20-Poly1305 e AES-256-GCM sobre o OpenSSL do sistema, com nonce sorteado",
+      "versao": "0.1.0",
+      "tags": [
+        "aead",
+        "criptografia",
+        "chacha20-poly1305",
+        "aes-gcm"
+      ]
+    },
+    {
+      "nome": "ascii85",
+      "descricao": "Codificacao Ascii85 da Adobe (PDF e PostScript) e Z85 (ZeroMQ)",
+      "versao": "0.1.0",
+      "tags": [
+        "ascii85",
+        "base85",
+        "z85",
+        "encoding"
+      ]
+    },
+    {
+      "nome": "atores",
+      "descricao": "Atores com estado proprio, caixa de mensagens, resposta e reinicio apos falha",
+      "versao": "0.1.0",
+      "tags": [
+        "atores",
+        "mensagens",
+        "concorrencia"
+      ]
+    },
+    {
+      "nome": "base58",
+      "descricao": "Codificacao Base58 (alfabeto do Bitcoin) e Base58Check com soma SHA-256 dupla",
+      "versao": "0.1.0",
+      "tags": [
+        "base58",
+        "encoding",
+        "bitcoin"
+      ]
+    },
+    {
+      "nome": "bigint",
+      "descricao": "Inteiros de precisao arbitraria com sinal: soma, multiplicacao, divisao, potencia, potencia modular e mdc",
+      "versao": "0.1.0",
+      "tags": [
+        "bigint",
+        "inteiro",
+        "matematica"
+      ]
+    },
+    {
+      "nome": "blake2",
+      "descricao": "Hash BLAKE2b e BLAKE2s (RFC 7693) com tamanho de saida variavel e chave opcional",
+      "versao": "0.1.0",
+      "tags": [
+        "blake2",
+        "hash",
+        "mac",
+        "rfc7693"
+      ]
+    },
+    {
+      "nome": "bloom",
+      "descricao": "Filtro de Bloom para textos, dimensionado por quantidade e taxa de falso positivo",
+      "versao": "0.1.0",
+      "tags": [
+        "bloom",
+        "filtro",
+        "estrutura"
+      ]
+    },
+    {
+      "nome": "busca-binaria",
+      "descricao": "Busca binaria generica: limite inferior e superior, faixa de iguais, insercao ordenada e busca por predicado",
+      "versao": "0.1.0",
+      "tags": [
+        "busca",
+        "binaria",
+        "algoritmo"
+      ]
+    },
+    {
+      "nome": "caminho-minimo",
+      "descricao": "Dijkstra com fila de prioridade e A* sobre o Grafo do pacote grafo",
+      "versao": "0.1.0",
+      "tags": [
+        "grafo",
+        "dijkstra",
+        "a-estrela",
+        "caminho"
+      ]
+    },
+    {
+      "nome": "chacha20",
+      "descricao": "Cifra de fluxo ChaCha20 e autenticador Poly1305 (RFC 8439) isolados, sobre o OpenSSL do sistema",
+      "versao": "0.1.0",
+      "tags": [
+        "chacha20",
+        "poly1305",
+        "criptografia",
+        "rfc8439"
+      ]
+    },
+    {
+      "nome": "circuit-breaker",
+      "descricao": "Disjuntor para chamadas a servicos que falham, com estados fechado, aberto e meio-aberto",
+      "versao": "0.1.0",
+      "tags": [
+        "circuit-breaker",
+        "disjuntor",
+        "resiliencia",
+        "retry"
+      ]
+    },
+    {
+      "nome": "complexos",
+      "descricao": "Numeros complexos: aritmetica, modulo, argumento, exponencial, raiz, potencia e equacao do segundo grau",
+      "versao": "0.1.0",
+      "tags": [
+        "complexo",
+        "matematica"
+      ]
+    },
+    {
+      "nome": "crc",
+      "descricao": "CRC-8, CRC-16 e CRC-32 em doze configuracoes do catalogo, em partes e com parametros proprios",
+      "versao": "0.1.0",
+      "tags": [
+        "crc",
+        "checksum",
+        "crc32",
+        "crc16"
+      ]
+    },
+    {
+      "nome": "dados-orientado",
+      "descricao": "ECS: entidades, componentes em colunas e consultas, com numeros de entidade que nao se confundem",
+      "versao": "0.1.0",
+      "tags": [
+        "ecs",
+        "entidade",
+        "componente",
+        "jogo",
+        "dados"
+      ]
+    },
+    {
+      "nome": "data-hora-fuso",
+      "descricao": "Conversao entre UTC e hora local por fuso IANA, com horario de verao e historico (TZif, RFC 8536)",
+      "versao": "0.1.0",
+      "tags": [
+        "fuso",
+        "timezone",
+        "data",
+        "hora",
+        "tzdata"
+      ]
+    },
+    {
+      "nome": "declarativo-regras",
+      "descricao": "Regras de negocio em texto (se ... entao ...), com prioridade, encadeamento e explicacao",
+      "versao": "0.1.0",
+      "tags": [
+        "regras",
+        "negocio",
+        "dsl",
+        "motor"
+      ]
+    },
+    {
+      "nome": "diff-binario",
+      "descricao": "Remendo binario compacto entre duas sequencias de bytes, com CRC-32 das duas pontas",
+      "versao": "0.1.0",
+      "tags": [
+        "diff",
+        "patch",
+        "binario",
+        "delta"
+      ]
+    },
+    {
+      "nome": "docs-br",
+      "descricao": "Validacao, digitos verificadores e mascaras de CPF, CNPJ (numerico e alfanumerico) e CEP",
+      "versao": "0.1.0",
+      "tags": [
+        "cpf",
+        "cnpj",
+        "cep",
+        "brasil"
+      ]
+    },
+    {
+      "nome": "feed",
+      "descricao": "Leitura e escrita de RSS 2.0 e Atom 1.0 em um formato comum",
+      "versao": "0.1.0",
+      "tags": [
+        "rss",
+        "atom",
+        "feed",
+        "xml"
+      ]
+    },
+    {
+      "nome": "feriados-br",
+      "descricao": "Feriados nacionais do Brasil, Pascoa e datas moveis, e calculo de dias uteis",
+      "versao": "0.1.0",
+      "tags": [
+        "feriado",
+        "brasil",
+        "dias uteis",
+        "calendario"
+      ]
+    },
+    {
+      "nome": "flags",
+      "descricao": "Feature flags por nome, com porcentagem estavel de chaves, listas de excecao e leitura de arquivo texto",
+      "versao": "0.1.0",
+      "tags": [
+        "feature-flag",
+        "flags",
+        "configuracao"
+      ]
+    },
+    {
+      "nome": "fracoes",
+      "descricao": "Numeros racionais exatos sobre inteiros de 64 bits, sempre reduzidos, com deteccao de estouro",
+      "versao": "0.1.0",
+      "tags": [
+        "fracao",
+        "racional",
+        "matematica"
+      ]
+    },
+    {
+      "nome": "funcional",
+      "descricao": "Funcoes de ordem superior genericas: mapa, filtra, reduz, agrupa, compoe, parcial e memo",
+      "versao": "0.1.0",
+      "tags": [
+        "funcional",
+        "map",
+        "filter",
+        "reduce",
+        "generico"
+      ]
+    },
+    {
+      "nome": "fuzz",
+      "descricao": "Busca de entradas que quebram uma funcao, por mutacao de exemplos, com encolhimento da falha",
+      "versao": "0.1.0",
+      "tags": [
+        "teste",
+        "fuzz",
+        "aleatorio",
+        "propriedade"
+      ]
+    },
+    {
+      "nome": "genericos",
+      "descricao": "Tipos genericos de uso geral: opcao, resultado, par, fila de duas pontas, fila de prioridade e conjunto",
+      "versao": "0.1.0",
+      "tags": [
+        "generico",
+        "opcao",
+        "resultado",
+        "fila",
+        "heap",
+        "conjunto"
+      ]
+    },
+    {
+      "nome": "html-sanitizar",
+      "descricao": "Limpa HTML de terceiros por lista de permissao, com saida remontada e escapada",
+      "versao": "0.1.0",
+      "tags": [
+        "html",
+        "seguranca",
+        "xss",
+        "sanitizar"
+      ]
+    },
+    {
+      "nome": "iban",
+      "descricao": "Validacao, montagem e formatacao de IBAN com tamanho por pais e mod 97",
+      "versao": "0.1.0",
+      "tags": [
+        "iban",
+        "banco",
+        "validacao"
+      ]
+    },
+    {
+      "nome": "ical",
+      "descricao": "Leitura e escrita de iCalendar (RFC 5545) com eventos, alarmes e expansao de recorrencias RRULE",
+      "versao": "0.1.0",
+      "tags": [
+        "ical",
+        "calendario",
+        "rrule",
+        "rfc5545"
+      ]
+    },
+    {
+      "nome": "id-curto",
+      "descricao": "Identificadores curtos para URL, aleatorios sem vies ou a partir de inteiros em Base62",
+      "versao": "0.1.0",
+      "tags": [
+        "id",
+        "nanoid",
+        "base62",
+        "url"
+      ]
+    },
+    {
+      "nome": "imagem-png",
+      "descricao": "Leitura e escrita de PNG: todos os tipos de cor, 1 a 16 bits, transparencia e Adam7",
+      "versao": "0.1.0",
+      "tags": [
+        "png",
+        "imagem",
+        "zlib"
+      ]
+    },
+    {
+      "nome": "imutavel",
+      "descricao": "Lista e mapa imutaveis genericos, com versoes que compartilham memoria (arvore AVL persistente)",
+      "versao": "0.1.0",
+      "tags": [
+        "imutavel",
+        "persistente",
+        "lista",
+        "mapa",
+        "avl"
+      ]
+    },
+    {
+      "nome": "logica",
+      "descricao": "Programacao em logica: fatos, regras, consultas, listas, contas, negacao e corte",
+      "versao": "0.1.0",
+      "tags": [
+        "logica",
+        "prolog",
+        "regras",
+        "unificacao"
+      ]
+    },
+    {
+      "nome": "luhn",
+      "descricao": "Algoritmo de Luhn: validacao, digito verificador, IMEI e ocultacao de numero de cartao",
+      "versao": "0.1.0",
+      "tags": [
+        "luhn",
+        "cartao",
+        "imei",
+        "validacao"
+      ]
+    },
+    {
+      "nome": "matriz",
+      "descricao": "Algebra linear densa: produto, transposta, determinante, inversa e sistemas lineares",
+      "versao": "0.1.0",
+      "tags": [
+        "matriz",
+        "algebra linear",
+        "matematica"
+      ]
+    },
+    {
+      "nome": "metricas",
+      "descricao": "Contadores, medidores e histogramas com rotulos no formato texto do Prometheus",
+      "versao": "0.1.0",
+      "tags": [
+        "metricas",
+        "prometheus",
+        "observabilidade"
+      ]
+    },
+    {
+      "nome": "migra-cli",
+      "descricao": "Comando que aplica migracoes SQL numeradas de uma pasta num banco SQLite e confere se mudaram",
+      "versao": "0.1.0",
+      "tags": [
+        "sqlite",
+        "migracao",
+        "cli",
+        "sql"
+      ]
+    },
+    {
+      "nome": "mock",
+      "descricao": "Dubles de teste: respostas combinadas, sequencias, erros e conferencia das chamadas",
+      "versao": "0.1.0",
+      "tags": [
+        "teste",
+        "mock",
+        "stub",
+        "espiao"
+      ]
+    },
+    {
+      "nome": "moeda",
+      "descricao": "Valores em reais sobre decimal: formatar, ler, arredondar, calcular percentual e ratear sem perder centavos",
+      "versao": "0.1.0",
+      "tags": [
+        "moeda",
+        "real",
+        "dinheiro",
+        "decimal"
+      ]
+    },
+    {
+      "nome": "numero-extenso",
+      "descricao": "Numeros por extenso em portugues: cardinais, ordinais e valores em reais",
+      "versao": "0.1.0",
+      "tags": [
+        "extenso",
+        "portugues",
+        "numero"
+      ]
+    },
+    {
+      "nome": "numeros-romanos",
+      "descricao": "Conversao entre inteiros de 1 a 3999 e algarismos romanos canonicos",
+      "versao": "0.1.0",
+      "tags": [
+        "romano",
+        "numero",
+        "conversao"
+      ]
+    },
+    {
+      "nome": "observa-arquivos",
+      "descricao": "Data de modificacao, tamanho e tipo de arquivos, e aviso de criados, mudados e apagados numa pasta",
+      "versao": "0.1.0",
+      "tags": [
+        "arquivo",
+        "mtime",
+        "stat",
+        "watch"
+      ]
+    },
+    {
+      "nome": "automacao-cli",
+      "descricao": "Executor de tarefas em TOML com dependencias, tempo limite e execucao so do que mudou",
+      "versao": "0.1.0",
+      "tags": [
+        "cli",
+        "tarefas",
+        "build",
+        "automacao"
+      ]
+    },
+    {
+      "nome": "ofsweb-app",
+      "descricao": "Base para aplicacoes web sobre ofsweb: moldura, formularios com CSRF e validacao, login e avisos",
+      "versao": "0.1.0",
+      "tags": [
+        "web",
+        "app",
+        "formulario",
+        "csrf",
+        "sessao"
+      ]
+    },
+    {
+      "nome": "ofx",
+      "descricao": "Leitor de extratos bancarios OFX (1.x SGML e 2.x XML) com contas, saldos e lancamentos em centavos",
+      "versao": "0.1.0",
+      "tags": [
+        "ofx",
+        "banco",
+        "extrato",
+        "financas"
+      ]
+    },
+    {
+      "nome": "ordenacao",
+      "descricao": "Ordenacao generica no lugar com comparador: insercao, mesclagem, rapida e heap",
+      "versao": "0.1.0",
+      "tags": [
+        "ordenacao",
+        "sort",
+        "algoritmo"
+      ]
+    },
+    {
+      "nome": "plural-pt",
+      "descricao": "Plural e singular em portugues por regras e excecoes, e contagem com a forma certa",
+      "versao": "0.1.0",
+      "tags": [
+        "plural",
+        "portugues",
+        "texto"
+      ]
+    },
+    {
+      "nome": "pool-conexoes",
+      "descricao": "Pool generico de conexoes com limite, espera, teste antes do uso e descarte das ociosas",
+      "versao": "0.1.0",
+      "tags": [
+        "pool",
+        "conexao",
+        "recurso",
+        "concorrencia"
+      ]
+    },
+    {
+      "nome": "radical-pt",
+      "descricao": "Radical de palavras em portugues pelo algoritmo Snowball, para busca e agrupamento",
+      "versao": "0.1.0",
+      "tags": [
+        "stemmer",
+        "radical",
+        "portugues",
+        "busca"
+      ]
+    },
+    {
+      "nome": "rastreio",
+      "descricao": "Cabecalhos traceparent e tracestate (W3C Trace Context) para rastreamento distribuido",
+      "versao": "0.1.0",
+      "tags": [
+        "traceparent",
+        "rastreamento",
+        "w3c",
+        "observabilidade"
+      ]
+    },
+    {
+      "nome": "reativo",
+      "descricao": "Valores derivados que se recalculam sozinhos quando as fontes mudam, com lotes e observadores",
+      "versao": "0.1.0",
+      "tags": [
+        "reativo",
+        "sinais",
+        "observador",
+        "planilha"
+      ]
+    },
+    {
+      "nome": "robots",
+      "descricao": "Leitor de robots.txt (RFC 9309) com grupos por agente, curingas, sitemaps e Crawl-delay",
+      "versao": "0.1.0",
+      "tags": [
+        "robots",
+        "crawler",
+        "web",
+        "rfc9309"
+      ]
+    },
+    {
+      "nome": "sequencia-hash",
+      "descricao": "Hash rolante (Rabin-Karp) para buscar varios padroes, achar trechos repetidos e o maior trecho comum",
+      "versao": "0.1.0",
+      "tags": [
+        "rabin-karp",
+        "hash",
+        "busca",
+        "texto"
+      ]
+    },
+    {
+      "nome": "sitemap",
+      "descricao": "Gera sitemap.xml e indice de sitemaps com validacao de URL, data e limites do protocolo",
+      "versao": "0.1.0",
+      "tags": [
+        "sitemap",
+        "xml",
+        "seo",
+        "web"
+      ]
+    },
+    {
+      "nome": "sql-construtor",
+      "descricao": "Montagem de SELECT, INSERT, UPDATE e DELETE com parametros vinculados, para SQLite e PostgreSQL",
+      "versao": "0.1.0",
+      "tags": [
+        "sql",
+        "consulta",
+        "sqlite",
+        "postgres"
+      ]
+    },
+    {
+      "nome": "orm-leve",
+      "descricao": "Modelos, gravacao, busca, referencias e transacoes sobre SQLite, sem escrever SQL",
+      "versao": "0.1.0",
+      "tags": [
+        "orm",
+        "sqlite",
+        "modelo",
+        "banco"
+      ]
+    },
+    {
+      "nome": "ssg",
+      "descricao": "Gerador de site estatico: Markdown com metadados, modelos HTML, etiquetas, feed e sitemap",
+      "versao": "0.1.0",
+      "tags": [
+        "site",
+        "estatico",
+        "markdown",
+        "blog",
+        "cli"
+      ]
+    },
+    {
+      "nome": "tempo-relativo",
+      "descricao": "Instantes e duracoes em portugues: ha 3 minutos, em 2 dias, ontem, 1 h 30 min",
+      "versao": "0.1.0",
+      "tags": [
+        "tempo",
+        "data",
+        "portugues",
+        "duracao"
+      ]
+    },
+    {
+      "nome": "testes-bdd",
+      "descricao": "Cenarios de teste em portugues (Dado, Quando, Entao) ligados a funcoes por frases-modelo",
+      "versao": "0.1.0",
+      "tags": [
+        "teste",
+        "bdd",
+        "gherkin",
+        "cenario"
+      ]
+    },
+    {
+      "nome": "tokenizador",
+      "descricao": "Divide texto em portugues em palavras, numeros, URLs, e-mails e pontuacao, com posicao; frases, n-gramas e normalizacao",
+      "versao": "0.1.0",
+      "tags": [
+        "token",
+        "texto",
+        "nlp",
+        "portugues"
+      ]
+    },
+    {
+      "nome": "busca-texto",
+      "descricao": "Indice de busca em memoria com relevancia BM25 para textos em portugues, com radical e sem acento",
+      "versao": "0.1.0",
+      "tags": [
+        "busca",
+        "bm25",
+        "indice",
+        "portugues"
+      ]
+    },
+    {
+      "nome": "ulid",
+      "descricao": "Identificadores ULID ordenaveis por data, com gerador monotonico",
+      "versao": "0.1.0",
+      "tags": [
+        "ulid",
+        "id",
+        "identificador"
+      ]
+    },
+    {
+      "nome": "unidades",
+      "descricao": "Conversao entre unidades de comprimento, massa, tempo, area, volume, velocidade, dados, energia, potencia, pressao, angulo e temperatura",
+      "versao": "0.1.0",
+      "tags": [
+        "unidades",
+        "medida",
+        "conversao"
+      ]
+    },
+    {
+      "nome": "vcard",
+      "descricao": "Leitura e escrita de contatos vCard 3.0 e 4.0",
+      "versao": "0.1.0",
+      "tags": [
+        "vcard",
+        "contato",
+        "agenda"
+      ]
+    },
+    {
+      "nome": "x25519",
+      "descricao": "Troca de chaves Diffie-Hellman X25519 (RFC 7748) sobre o OpenSSL do sistema",
+      "versao": "0.1.0",
+      "tags": [
+        "x25519",
+        "diffie-hellman",
+        "criptografia",
+        "rfc7748"
       ]
     }
   ]
