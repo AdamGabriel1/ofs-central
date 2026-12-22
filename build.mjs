@@ -1,11 +1,11 @@
 // Gera data/*.json a partir dos repositórios irmãos (clones locais).
-// Uso: node build.mjs <caminho ofs-libs> <caminho ofs-rosetta-solutions>
+// Uso: node build.mjs <caminho ofs-libs> <caminho ofs-workbench/exemplos/rosetta>
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, basename } from "node:path";
 
 const [libs, rosetta] = process.argv.slice(2);
 if (!libs || !rosetta) {
-  console.error("uso: node build.mjs <ofs-libs> <ofs-rosetta-solutions>");
+  console.error("uso: node build.mjs <ofs-libs> <ofs-workbench/exemplos/rosetta>");
   process.exit(1);
 }
 mkdirSync("data", { recursive: true });
