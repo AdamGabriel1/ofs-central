@@ -122,15 +122,15 @@ function grafico(alvo, entradas) {
   const mk = (tag, attrs) => { const n = document.createElementNS(ns, tag); Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, v)); return n; };
   svg.append(mk("line", { x1: pad, y1: H - pad, x2: W - pad, y2: H - pad, stroke: "rgba(255,255,255,.2)" }));
   svg.append(mk("line", { x1: pad, y1: pad, x2: pad, y2: H - pad, stroke: "rgba(255,255,255,.2)" }));
-  svg.append(mk("polyline", { points: entradas.map((e, i) => `${x(i)},${y(e.total_ms)}`).join(" "), fill: "none", stroke: "#00f0ff", "stroke-width": 2 }));
+  svg.append(mk("polyline", { points: entradas.map((e, i) => `${x(i)},${y(e.total_ms)}`).join(" "), fill: "none", stroke: "#c084fc", "stroke-width": 2 }));
   entradas.forEach((e, i) => {
-    const c = mk("circle", { cx: x(i), cy: y(e.total_ms), r: 4, fill: "#8b5cf6" });
+    const c = mk("circle", { cx: x(i), cy: y(e.total_ms), r: 4, fill: "#7c3aed" });
     const t = document.createElementNS(ns, "title");
     t.textContent = `${e.commit.slice(0, 7)} · ${e.data.slice(0, 10)} · ${e.total_ms.toFixed(1)} ms`;
     c.append(t);
     svg.append(c);
   });
-  const txt = mk("text", { x: pad, y: 14, fill: "#a49cc4", "font-size": 11 });
+  const txt = mk("text", { x: pad, y: 14, fill: "#b3b3b3", "font-size": 11 });
   txt.textContent = `${max.toFixed(0)} ms (topo)`;
   svg.append(txt);
   alvo.replaceChildren(svg);
