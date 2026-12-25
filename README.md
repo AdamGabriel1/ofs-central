@@ -4,8 +4,8 @@ Página estática que reúne o ecossistema da linguagem **OFS (Obsidian Fault Sc
 
 - **Playground** no navegador (WebAssembly), com o [ofsplay](https://github.com/AdamGabriel1/ofsplay);
 - **Catálogo** de bibliotecas publicadas no Quarry, a partir do [ofs-libs](https://github.com/AdamGabriel1/ofs-libs);
-- **Exercícios Rosetta Code** com código e saída esperada, a partir do [ofs-workbench](https://github.com/AdamGabriel1/ofs-workbench/tree/main/exemplos/rosetta);
-- **Desempenho** da linguagem e das bibliotecas, com o histórico publicado pelo [ofsbench, no ofs-workbench](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas-node/ofsbench).
+- **Exercícios Rosetta Code** com código e saída esperada, a partir do [ofs-ferramentas](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/exemplos/rosetta);
+- **Desempenho** da linguagem e das bibliotecas, com o histórico publicado pelo [ofsbench, no ofs-ferramentas](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/ferramentas-node/ofsbench).
 
 Publicada em: https://adamgabriel1.github.io/ofs-central/
 
@@ -23,12 +23,12 @@ Publicada em: https://adamgabriel1.github.io/ofs-central/
 
 ## Atualizar os dados
 
-O `build.mjs` lê clones locais dos repositórios `ofs-libs` e `ofs-workbench`:
+O `build.mjs` lê clones locais dos repositórios `ofs-libs` e `ofs-ferramentas`:
 
 ```bash
 git clone https://github.com/AdamGabriel1/ofs-libs.git
-git clone https://github.com/AdamGabriel1/ofs-workbench.git
-node build.mjs ofs-libs ofs-workbench/exemplos/rosetta
+git clone https://github.com/AdamGabriel1/ofs-ferramentas.git
+node build.mjs ofs-libs ofs-ferramentas/workbench/exemplos/rosetta
 ```
 
 Depois de rodar, confira as mudanças em `data/` e faça o commit.
